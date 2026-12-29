@@ -1,6 +1,7 @@
-﻿<Project Sdk="Microsoft.NET.Sdk" TreatAsLocalProperty="VersionPrefix">
+﻿<Project Sdk="Microsoft.NET.Sdk" TreatAsLocalProperty="Version;VersionPrefix">
   <PropertyGroup>
     <TargetFrameworks>net48</TargetFrameworks>
+    <Version></Version>
     <VersionPrefix>3.0.1</VersionPrefix>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
   </PropertyGroup>
